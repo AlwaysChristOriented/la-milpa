@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu and order · La Milpa</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M2 20 Q20 46 38 20 Q20 34 2 20Z" fill="#ffb000"/><path d="M4 19 Q8 8 18 11 Q26 4 36 18Z" fill="#0f6b5c"/><circle cx="14" cy="14" r="2.5" fill="#fff"/><circle cx="24" cy="12" r="2.5" fill="#ff7a1a"/></svg>La Milpa</a>
+    <nav><a href="index.html">Home</a><a href="menu.html" aria-current="page">Menu &amp; order</a><a href="reserve.html">Reserve</a></nav>
+  </div>
+</header>
+<svg id="picado" viewBox="0 0 1700 70" preserveAspectRatio="xMinYMin slice" aria-hidden="true"></svg>
+
+<section class="band">
+  <div class="wrap">
+    <h1>Menu</h1>
+    <p class="muted">Order ahead for pickup. Everything is made to order, and tortillas are gluten-free unless noted.</p>
+    <div class="menu">
+      <div>
+        <nav class="tabs" id="tabs" aria-label="Menu sections"></nav>
+        <div id="menuList"></div>
+      </div>
+
+      <aside class="order" aria-live="polite">
+        <form id="orderForm" class="form" novalidate>
+          <h2>Your order (<span id="count">0</span>)</h2>
+          <div id="lines"></div>
+          <div class="sum"><span>Total</span><span id="total">$0.00</span></div>
+          <label>Pickup time<select id="pickup"></select></label>
+          <label>Name<input id="oName" autocomplete="name"></label>
+          <label>Phone<input id="oPhone" type="tel" autocomplete="tel"></label>
+          <p class="err" id="oErr" role="alert"></p>
+          <button class="btn" type="submit">Place pickup order</button>
+          <p class="note" style="margin:0">Pay when you collect. Prices are samples.</p>
+        </form>
+        <div id="ok" class="ok" hidden>
+          <h2>Order placed!</h2>
+          <div class="num" id="okNum"></div>
+          <p id="okText"></p>
+          <button class="btn alt" type="button" id="newOrder">Start a new order</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <div><a class="logo" href="index.html">La Milpa</a><p style="margin-top:12px">Taqueria & agua fresca bar.</p><p class="note" style="color:#c9aeb3">La Milpa is a fictional restaurant created as a website portfolio demo. Address, phone and prices are samples.</p></div>
+    <div><h3>Visit</h3><a href="menu.html">Menu &amp; order</a><a href="reserve.html">Reserve a table</a></div>
+    <div><h3>Contact</h3><span>2140 Mission Avenue</span><br><span>(555) 014-8820</span></div>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
